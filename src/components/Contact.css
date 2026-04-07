@@ -1,0 +1,261 @@
+.contact {
+  position: relative;
+  padding: 7rem 2rem;
+  background: linear-gradient(180deg, #0D0520 0%, #1A0A3D 100%);
+  overflow: hidden;
+}
+
+.contact__glow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(74, 30, 158, 0.25) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.contact__container {
+  position: relative;
+  z-index: 2;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.contact__eyebrow {
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--gold);
+  text-align: center;
+  margin-bottom: 0.75rem;
+  opacity: 0.8;
+}
+
+.contact__cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.contact__card--full {
+  grid-column: 1 / -1;
+}
+
+.contact__card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 215, 0, 0.12);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  display: flex;
+  gap: 1.25rem;
+  transition: border-color var(--transition), background var(--transition), transform var(--transition);
+}
+
+.contact__card:hover {
+  border-color: rgba(255, 215, 0, 0.3);
+  transform: translateY(-4px);
+}
+
+.contact__card--instagram {
+  text-decoration: none;
+  color: inherit;
+  align-items: center;
+}
+
+.contact__card--instagram:hover {
+  background: rgba(255, 215, 0, 0.04);
+}
+
+.contact__card-icon {
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: rgba(255, 215, 0, 0.1);
+  border: 1px solid rgba(255, 215, 0, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gold);
+}
+
+.contact__card-icon--whatsapp {
+  background: rgba(37, 211, 102, 0.12);
+  border-color: rgba(37, 211, 102, 0.3);
+  color: #25D366;
+}
+
+.contact__whatsapp-links {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.contact__whatsapp-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #25D366;
+  color: #fff;
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  font-weight: 600;
+  padding: 0.5rem 1.1rem;
+  border-radius: 50px;
+  transition: opacity var(--transition), transform var(--transition), box-shadow var(--transition);
+}
+
+.contact__whatsapp-btn:hover {
+  opacity: 0.92;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(37, 211, 102, 0.35);
+}
+
+.contact__card-info {
+  flex: 1;
+}
+
+.contact__card-info h3 {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--gold);
+  margin-bottom: 0.25rem;
+  letter-spacing: 0.05em;
+}
+
+.contact__card-info p {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--white);
+  margin-bottom: 0.4rem;
+}
+
+.contact__card-info span {
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  font-weight: 300;
+  color: var(--white-muted);
+  line-height: 1.5;
+}
+
+.contact__card-arrow {
+  font-size: 1.4rem;
+  color: var(--gold);
+  opacity: 0.6;
+  transition: transform var(--transition);
+}
+
+.contact__card--instagram:hover .contact__card-arrow {
+  transform: translateX(4px);
+  opacity: 1;
+}
+
+.contact__steps {
+  list-style: none;
+  padding: 0;
+  margin-top: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  counter-reset: steps;
+}
+
+.contact__steps li {
+  counter-increment: steps;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 300;
+  color: var(--white-muted);
+  line-height: 1.5;
+}
+
+.contact__steps li::before {
+  content: counter(steps);
+  font-family: var(--font-heading);
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--purple-deep);
+  background: var(--gold);
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.contact__guarantee {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1.5rem 2rem;
+  background: rgba(255, 215, 0, 0.05);
+  border: 1px solid rgba(255, 215, 0, 0.15);
+  border-radius: var(--radius);
+  text-align: left;
+}
+
+.contact__guarantee-icon {
+  font-size: 1.2rem;
+  color: var(--gold);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.contact__guarantee p {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 300;
+  color: var(--white-muted);
+  line-height: 1.65;
+}
+
+.contact__guarantee strong {
+  color: var(--gold);
+  font-weight: 600;
+}
+
+@media (max-width: 700px) {
+  .contact__cards {
+    grid-template-columns: 1fr;
+  }
+
+  .contact__card--full {
+    grid-column: auto;
+  }
+
+  .contact__card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .contact__card--instagram {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .contact__card-arrow {
+    margin-left: auto;
+  }
+
+  .contact__whatsapp-links {
+    flex-direction: column;
+  }
+
+  .contact__whatsapp-btn {
+    width: fit-content;
+  }
+}

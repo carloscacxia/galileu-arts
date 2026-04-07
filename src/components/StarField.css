@@ -1,0 +1,18 @@
+.starfield {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.starfield__star {
+  position: absolute;
+  background: #FFD700;
+  border-radius: 50%;
+  animation: twinkle ease-in-out infinite;
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: var(--op, 0.4); transform: scale(1); }
+  50% { opacity: calc(var(--op, 0.4) * 0.3); transform: scale(0.6); }
+}
